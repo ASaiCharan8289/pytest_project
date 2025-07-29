@@ -9,3 +9,4 @@ driver = webdriver.Chrome(url)
 driver.maximize_window()
 driver.implicitly_wait(5)
 driver.close()
+
